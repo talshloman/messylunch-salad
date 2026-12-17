@@ -748,3 +748,19 @@ kbd {
   #screen-menu { gap: 2%; padding-top: 8px; padding-bottom: 8px; }
   #screen-menu > .menu-main { gap: 6px; }
 }
+
+/* Survival: the seasonings are picked in the middle of the game, over the arena. */
+#overlay-season .dialog { max-width: 94%; }
+@media (max-height: 520px) {
+  #overlay-season .dialog { gap: 6px; padding: 8px 14px; }
+  #overlay-season h2 { font-size: 22px; margin: 0; }
+  #overlay-season p { font-size: 14px; margin: 0; }
+  #overlay-season .choices { gap: 8px; flex-wrap: nowrap; }
+}
+/* The fullest menu on a small tablet: a quest to continue, records, and the statistics button. */
+@media (min-height: 521px) and (max-height: 740px) and (orientation: landscape) and (min-width: 900px) {
+  #screen-menu h1 { font-size: 64px; }
+  #screen-menu .hero svg { width: 96px; }
+  #screen-menu .menu-buttons { gap: 10px; }
+  #screen-menu .btn { font-size: 18px; padding: 8px 20px; }
+}

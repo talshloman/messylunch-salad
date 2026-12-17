@@ -52,6 +52,7 @@
       <button type="button" class="btn btn-primary" data-action="run-continue-saved" id="btn-continue" hidden></button>
       <button type="button" class="btn btn-primary" data-action="run-new" data-i18n="menu.run">Salad Quest</button>
       <button type="button" class="btn" data-action="daily" id="btn-daily"></button>
+      <button type="button" class="btn" data-action="survival" id="btn-survival"></button>
       <button type="button" class="btn" data-action="mode-1p" data-i18n="menu.quick">Quick fight vs CPU</button>
       <button type="button" class="btn" data-action="mode-2p" data-i18n="menu.twoP">Two players, one keyboard</button>
       <button type="button" class="btn btn-ghost" data-action="book" id="btn-book"></button>
@@ -171,6 +172,13 @@
           <button type="button" class="btn btn-primary" data-action="resume" data-i18n="howto.back">Back to the fight</button>
         </div>
       </div>
+      <div class="overlay" id="overlay-season" role="dialog" aria-modal="true" aria-labelledby="season-title" hidden>
+        <div class="card dialog">
+          <h2 id="season-title" data-i18n="season.title">Pick a seasoning</h2>
+          <p id="season-sub"></p>
+          <div class="choices" id="season-choices"></div>
+        </div>
+      </div>
       <div class="overlay" id="overlay-result" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden>
         <div class="card dialog">
           <div class="result-art" id="result-art"></div>
@@ -207,6 +215,7 @@
 <script src="src/i18n.js"></script>
 <script src="src/run.js"></script>
 <script src="src/daily.js"></script>
+<script src="src/survival.js"></script>
 <script src="src/recipes.js"></script>
 <script src="src/storage.js"></script>
 <script src="src/log.js"></script>
