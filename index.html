@@ -55,6 +55,7 @@
       <button type="button" class="btn" data-action="mode-1p" data-i18n="menu.quick">קרב מהיר מול המחשב</button>
       <button type="button" class="btn" data-action="mode-2p" data-i18n="menu.twoP">שני שחקנים, מקלדת אחת</button>
       <button type="button" class="btn btn-ghost" data-action="book" id="btn-book"></button>
+      <button type="button" class="btn btn-ghost" data-action="closet" id="btn-closet"></button>
       <button type="button" class="btn btn-ghost" data-action="help" data-i18n="menu.help">איך משחקים</button>
     </div>
     <fieldset class="difficulty">
@@ -125,6 +126,20 @@
     <h2 id="book-title"></h2>
     <p class="hint" data-i18n="book.hint">כל סלט שמנצח בוס נכנס לספר. סלט אחד יכול להתאים לכמה מתכונים.</p>
     <ul class="book" id="book-list" tabindex="0" aria-labelledby="book-title"></ul>
+    <button type="button" class="btn btn-primary" data-action="back" data-i18n="common.back">חזרה</button>
+  </section>
+
+  <section id="screen-closet" class="screen" aria-labelledby="closet-title" hidden>
+    <h2 id="closet-title"></h2>
+    <p class="hint" data-i18n="closet.hint">לוחצים על תלבושת כדי ללבוש אותה, ולוחצים שוב כדי להוריד.</p>
+    <div class="closet">
+      <div class="closet-who">
+        <div class="closet-veggies" id="closet-veggies"></div>
+        <div class="closet-model" id="closet-model"></div>
+        <button type="button" class="btn" data-action="undress" id="closet-undress" data-i18n="closet.undress">להוריד הכול</button>
+      </div>
+      <ul class="closet-list" id="closet-list" tabindex="0" aria-labelledby="closet-title"></ul>
+    </div>
     <button type="button" class="btn btn-primary" data-action="back" data-i18n="common.back">חזרה</button>
   </section>
 
@@ -216,6 +231,7 @@
 <script src="src/daily.js"></script>
 <script src="src/survival.js"></script>
 <script src="src/recipes.js"></script>
+<script src="src/costumes.js"></script>
 <script src="src/storage.js"></script>
 <script src="src/log.js"></script>
 <script src="src/analytics.js"></script>

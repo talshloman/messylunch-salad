@@ -764,3 +764,69 @@ kbd {
   #screen-menu .menu-buttons { gap: 10px; }
   #screen-menu .btn { font-size: 18px; padding: 8px 20px; }
 }
+
+/* ---------- Costumes ---------- */
+#screen-closet { justify-content: flex-start; }
+.closet { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 18px; width: min(100%, 1000px); flex: 0 1 auto; min-height: 0; align-items: center; }
+.closet-who { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.closet-veggies { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; width: 100%; }
+.closet-veggies button { font: inherit; padding: 2px; background: transparent; border: 3px solid transparent; border-radius: 14px; cursor: pointer; }
+.closet-veggies button[aria-pressed="true"] { background: var(--card); border-color: var(--ink); }
+.closet-veggies svg { display: block; width: 100%; height: auto; }
+.closet-model svg { display: block; width: 220px; height: auto; }
+.closet-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 4px; list-style: none; text-align: start; max-height: 100%; overflow-y: auto; }
+.costume {
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--card);
+  border: 4px solid var(--ink);
+  border-radius: 22px;
+}
+button.costume { cursor: pointer; box-shadow: 0 4px 0 var(--ink); }
+.costume.is-on { background: var(--accent); }
+.costume.is-locked { background: transparent; border: 3px dashed var(--ink); }
+.costume svg { flex: 0 0 auto; width: 72px; height: 56px; }
+.costume.is-locked svg { filter: grayscale(1); opacity: 0.45; }
+.costume b, .costume .how { display: block; }
+.costume b { font-size: 19px; }
+.costume .how { font-size: 15px; color: var(--ink-2); }
+.costume.is-on .how { color: var(--ink); }
+.closet-veggies button:focus-visible, .costume:focus-visible, .closet-list:focus-visible { outline: 4px solid #2F7A3D; outline-offset: 2px; }
+.closet-list:focus-visible { border-radius: 22px; }
+.btn:disabled { visibility: hidden; } /* nothing to take off: keep its place */
+@media (max-width: 700px) and (orientation: portrait) {
+  .closet { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  #screen-closet { gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+  #screen-closet .hint { font-size: 16px; }
+  #screen-closet .btn { font-size: 17px; padding: 8px 20px; }
+  .closet { gap: 8px; }
+  .closet-model svg { width: 130px; }
+  .costume { flex-direction: column; text-align: center; gap: 4px; padding: 8px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  #screen-closet { gap: 6px; padding-top: 8px; padding-bottom: 8px; }
+  #screen-closet h2 { font-size: 22px; }
+  #screen-closet .hint { font-size: 14px; min-height: 0; }
+  #screen-closet .btn { font-size: 15px; padding: 4px 16px; border-width: 3px; box-shadow: 0 3px 0 var(--ink); }
+  .closet { grid-template-columns: 230px minmax(0, 1fr); gap: 12px; }
+  .closet-who { gap: 4px; }
+  .closet-model svg { width: 110px; }
+  .closet-list { gap: 6px; }
+  .costume { padding: 4px 10px; gap: 8px; border-width: 3px; border-radius: 16px; }
+  .costume svg { width: 48px; height: 38px; }
+  .costume b { font-size: 15px; }
+  .costume .how { font-size: 12px; }
+}
+@media (max-height: 310px) and (orientation: landscape) {
+  #screen-closet { gap: 4px; padding-top: 4px; padding-bottom: 4px; }
+  #screen-closet .hint { display: none; }
+  .closet { grid-template-columns: 200px minmax(0, 1fr); }
+  .closet-model svg { width: 80px; }
+}
